@@ -1,1 +1,1 @@
-Copyright 2015, by Martin Lippert, all rights reserved.
+Copyright 2015, Martin Lippert, all rights reserved.
